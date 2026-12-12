@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/*.csv
+data/processed/
+artifacts/*.joblib
+artifacts/*.json
+reports/*.png

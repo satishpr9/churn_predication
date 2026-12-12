@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: churn_ds
+Version: 0.1.0
+Summary: End-to-end B2B SaaS Customer Churn & Retention Intelligence Project
+Requires-Python: >=3.11
